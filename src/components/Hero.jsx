@@ -982,7 +982,8 @@ const Hero = () => {
               </div>
 
               <div className="flex flex-wrap items-center justify-center md:justify-start gap-10">
-                {/* FST Logo */}
+
+                {/* Capgemini Logo */}
                 <motion.div
                   whileHover={{ scale: 1.08, y: -3 }}
                   className="relative group"
@@ -992,14 +993,16 @@ const Hero = () => {
                 >
                   <div className="absolute inset-0 bg-gradient-to-r from-violet-500/20 to-cyan-400/20 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   <img
-                    src="/images/fst.png"
-                    alt="FST"
+                    src="/images/capgemini.png"
+                    alt="CAPGEMINI"
                     className="w-28 h-20 object-contain transition-all relative z-10"
                     style={{
                       filter: "brightness(0.1) invert(1)",
                     }}
                   />
                 </motion.div>
+                
+                
 
                 {/* ONCF Logo */}
                 <motion.div
@@ -1035,6 +1038,25 @@ const Hero = () => {
                     className="w-28 h-20 object-contain transition-all opacity-90 relative z-10"
                     style={{
                       filter: "contrast(1.1) brightness(1.1) saturate(1.2)",
+                    }}
+                  />
+                </motion.div>
+                
+                {/* FST Logo */}
+                <motion.div
+                  whileHover={{ scale: 1.08, y: -3 }}
+                  className="relative group"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 3.2, duration: 0.5 }}
+                >
+                  <div className="absolute inset-0 bg-gradient-to-r from-violet-500/20 to-cyan-400/20 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <img
+                    src="/images/fst.png"
+                    alt="FST"
+                    className="w-28 h-20 object-contain transition-all relative z-10"
+                    style={{
+                      filter: "brightness(0.1) invert(1)",
                     }}
                   />
                 </motion.div>
