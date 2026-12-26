@@ -137,7 +137,7 @@ const ChatbotMobile = ({ isOpen, onClose }) => {
       console.log("🚀 Sending message:", message);
 
       // En développement local, appeler directement HuggingFace
-      if (window.location.hostname === "localhost") {
+      if (import.meta.env.DEV) {
         console.log("🏠 Local development - calling HuggingFace directly");
 
         const controller = new AbortController();
