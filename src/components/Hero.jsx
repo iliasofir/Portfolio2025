@@ -995,7 +995,7 @@ const Hero = () => {
                   <img
                     src="/images/capgemini.png"
                     alt="CAPGEMINI"
-                    className="w-28 h-20 object-contain transition-all relative z-10"
+                    className="w-36 h-20 object-contain transition-all relative z-10"
                     style={{
                       filter: "brightness(0.1) invert(1)",
                     }}
